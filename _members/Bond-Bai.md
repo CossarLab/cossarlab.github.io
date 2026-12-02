@@ -1,5 +1,4 @@
 ---
----
 name: Bond Bai
 image: images/Claudine-Greenwood.jpeg
 role: PostDoc
