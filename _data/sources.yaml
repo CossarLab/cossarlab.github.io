@@ -1,8 +1,8 @@
-- id: doi:10.1371/journal.pcbi.1007128
+- id: doi.org/10.1039/d3sc01732j
   type: paper
   description: Lorem ipsum _dolor_ **sit amet**, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
   date: 2020-12-4
-  image: https://journals.plos.org/ploscompbiol/article/figure/image?size=inline&id=info:doi/10.1371/journal.pcbi.1007128.g001&rev=2
+  image: https://pubs.rsc.org/view-large/figure/34257147/d3sc01732j-ga.tif
   buttons:
     - type: manubot
       link: https://greenelab.github.io/meta-review/
