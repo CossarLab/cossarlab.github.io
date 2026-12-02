@@ -1,9 +1,14 @@
 ---
----
 
-# CossarLab's Website
+# Cossar Lab Website
+Chemical Biology and Induced Proximity
 
-An engaging 1-3 sentence description of your lab.
+At the Cossar Lab, we develop innovative chemical strategies to control protein function and unlock new opportunities for drug discovery. By combining chemical biology, molecular glue discovery, and structural biophysics, we aim to reprogramme protein interactions, tackle challenging therapeutic targets, and develop new approaches to treating human disease.
+
+# site social media and other links
+linkes:
+  Profile: https://www.dundee.ac.uk/people/peter-cossar
+  Linkedin: https://www.linkedin.com/in/peter-cossar-a4317368/
 
 {% include section.html %}
 
