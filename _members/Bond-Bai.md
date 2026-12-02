@@ -2,7 +2,7 @@
 name: Bond Bai
 image: images/Claudine-Greenwood.jpeg
 role: PostDoc
-Expertise: Structural Biology and Chemical Biology
+expertise: Structural Biology and Chemical Biology
 
 ---
 
