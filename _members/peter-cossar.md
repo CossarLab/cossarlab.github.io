@@ -1,6 +1,6 @@
 ---
 name: Peter Cossar
-image: images/photo.jpg
+image: images/Peter_Cossar_headshot.jpeg
 role: principal-investigator
 affiliation: University of Dundee
 
