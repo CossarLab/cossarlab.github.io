@@ -1,6 +1,6 @@
 ---
 name: Giulia Bonasegale
-image: images/Alyssa-Lin.jpeg
+image: images/Giulia-Bonasegale.webp
 role: PhD
 expertise: Chemical biology 
 
