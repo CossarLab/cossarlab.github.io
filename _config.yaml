@@ -5,16 +5,14 @@ description: At the Cossar Lab, we develop innovative chemical strategies to con
 header: images/background.jpg
 footer: images/background.jpg
 proofer: false
-
 # site social media and other links
-links: 
-https://www.dundee.ac.uk/people/peter-cossar
-https://www.linkedin.com/in/peter-cossar-a4317368/
-
-  email: pcossar001@dundee.ac.uk
-  orcid: https://orcid.org/0000-0002-8260-5710
-  google-scholar: https://scholar.google.com/citations?user=6idn3BgAAAAJ&hl=en
-  github: CossarLab
+linkes:
+  Profile: https://www.dundee.ac.uk/people/peter-cossar
+  Linkedin: https://www.linkedin.com/in/peter-cossar-a4317368/
+email: pcossar001@dundee.ac.uk
+orcid: https://orcid.org/0000-0002-8260-5710
+google-scholar: https://scholar.google.com/citations?user=6idn3BgAAAAJ&hl=en
+github: CossarLab
   
 
 ### jekyll settings
