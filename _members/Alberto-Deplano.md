@@ -1,7 +1,7 @@
 ---
 name: Alberto Deplano 
 image: images/Alyssa-Lin.jpg
-description:Visting PhD
+description: Visiting PhD
 expertise: Medicinal chemistry and Cell Biology
 
 ---
