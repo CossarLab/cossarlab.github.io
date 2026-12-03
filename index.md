@@ -84,3 +84,41 @@ Meet our great team.
   title="Our Team"
   text=text
 %}
+
+
+{% include section.html %}
+
+## Funding and Acknowledgements
+
+The Cossar Lab gratefully acknowledges funding from the **Royal Society** and the **Michael J. Fox Foundation for Parkinson's Research**, through the **LRRK2 Investigative Therapeutic Exchange (LITE)** initiative.
+
+We also acknowledge the support of the **University of Dundee**, where our research is conducted within the Centre for Targeted Protein Degradation (CeTPD).
+
+<div style="display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 45px; margin: 35px 0;">
+
+  <a href="https://royalsociety.org/" target="_blank" rel="noopener noreferrer">
+    <img
+      src="{{ '/images/royal-society-logo.png' | relative_url }}"
+      alt="The Royal Society"
+      style="max-width: 200px; max-height: 90px; object-fit: contain;"
+    >
+  </a>
+
+  <a href="https://www.michaeljfox.org/" target="_blank" rel="noopener noreferrer">
+    <img
+      src="{{ '/images/mjff-logo.png' | relative_url }}"
+      alt="Michael J. Fox Foundation"
+      style="max-width: 220px; max-height: 90px; object-fit: contain;"
+    >
+  </a>
+
+  <a href="https://www.dundee.ac.uk/" target="_blank" rel="noopener noreferrer">
+    <img
+      src="{{ '/images/dundee-logo.png' | relative_url }}"
+      alt="University of Dundee"
+      style="max-width: 200px; max-height: 90px; object-fit: contain;"
+    >
+  </a>
+
+</div>
+
