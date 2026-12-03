@@ -1,5 +1,5 @@
 ---
-title: Contact
+title: About the Lab
 nav:
   order: 5
   tooltip: Email, address, and location
