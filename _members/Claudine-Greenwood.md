@@ -2,6 +2,7 @@
 name: Claudine Greenwood
 image: images/Claudine-Greenwood.jpg
 role: PostDoc
+description: Senior Postdoctoral Researcher
 expertise: Chemical biology and structural Biology
 
 ---
