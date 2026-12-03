@@ -2,7 +2,7 @@
 name: Peter Cossar
 image: images/Peter_Cossar_headshot.jpeg
 role: PI
-position: Principal Investigator
+description: Principal Investigator
 
 ---
 ## {{ page.position }}
