@@ -1,6 +1,6 @@
 ---
 name: Jane Costello
-image: images/Giulia-Bonasegale.webp
+image: images/Jane.jpeg
 role: PhD
 expertise: Medicinal Chemistry and Chemical Biology
 
