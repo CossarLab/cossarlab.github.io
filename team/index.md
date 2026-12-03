@@ -2,31 +2,20 @@
 title: Team
 nav:
   order: 3
-  tooltip: About our team
+  tooltip: Meet our team
 ---
 
-# {% include icon.html icon="fa-solid fa-users" %}Team
+# {% include icon.html icon="fa-solid fa-users" %} Our Team
 
-
-{% include section.html %}
-
-{% include list.html data="members" component="portrait" filter="role == 'pi'" %}
-{% include list.html data="members" component="portrait" filter="role != 'pi'" %}
-
-{% include section.html background="images/background.jpg" dark=true %}
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis
-nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+Meet the researchers and students working in the Cossar Lab at the University of Dundee.
 
 {% include section.html %}
 
-{% capture content %}
+## Principal Investigator
 
-{% include figure.html image="images/photo.jpg" %}
-{% include figure.html image="images/photo.jpg" %}
-{% include figure.html image="images/photo.jpg" %}
+{% include list.html data="members" component="portrait" filter="role == 'principal-investigator'" %}
 
-{% endcapture %}
+## Lab Members
 
-{% include grid.html style="square" content=content %}
+{% include list.html data="members" component="portrait" filter="role != 'principal-investigator'" %}
+
