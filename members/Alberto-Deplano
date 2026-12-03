@@ -589,7 +589,7 @@
       
         <a
           href="/team/"
-          data-tooltip="About our team"
+          data-tooltip="Meet our team"
         >
           Team
         </a>
