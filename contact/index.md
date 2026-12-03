@@ -40,8 +40,8 @@ nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
 {%
   include figure.html
-  image="images/photo.jpg"
-  caption="Lorem ipsum"
+  image="images/Fishing cryrstals .jpg"
+  caption="Chloe and Claudine fishing crystals for X-ray crystallography"
 %}
 
 {% endcapture %}
