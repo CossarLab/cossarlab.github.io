@@ -1,7 +1,8 @@
 ---
 name: Bond Bai
 image: images/Claudine-Greenwood.jpeg
-role: PostDoc
+role: PostDoc 
+description: Postdoctoral Researcher Structural Biology
 expertise: Structural Biology and Chemical Biology
 
 ---
