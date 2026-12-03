@@ -2,6 +2,7 @@
 name: Giulia Bonasegale
 image: images/Giulia-Bonasegale.webp
 role: PhD
+description: PhD
 expertise: Chemical biology 
 
 ---
