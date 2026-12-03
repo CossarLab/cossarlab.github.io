@@ -1,7 +1,8 @@
 ---
 name: Alden Horwitz
 image: images/Alden.png
-role: Master's of Research 
+role: Master's of Research
+description: Master Student
 expertise: Biophysics
 
 ---
