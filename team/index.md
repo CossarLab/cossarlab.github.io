@@ -19,3 +19,7 @@ Meet the researchers and students working in the Cossar Lab at the University of
 
 {% include list.html data="members" component="portrait" filter="role != 'principal-investigator'" %}
 
+## Past Members
+
+- **Chloe Jackson** — Master's student (2025–2026)
+- **Ida Pacilio** — Visiting PhD (2026)
