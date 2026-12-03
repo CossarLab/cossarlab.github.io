@@ -1,6 +1,6 @@
 ---
 name: Claudine Greenwood
-image: images/Claudine-Greenwood.jpeg
+image: images/Claudine-Greenwood.jpg
 role: PostDoc
 expertise: Chemical biology and structural Biology
 
