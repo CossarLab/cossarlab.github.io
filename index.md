@@ -31,7 +31,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 {%
   include feature.html
-  image="[images/photo.jpg](https://pubs.rsc.org/view-large/figure/34257147/d3sc01732j-ga.tif)"
+  image="images/d3sc01732j-ga.png"
   link="research"
   title="Our Research"
   text=text
