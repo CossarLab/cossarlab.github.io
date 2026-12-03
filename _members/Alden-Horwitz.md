@@ -1,6 +1,6 @@
 ---
 name: Alden Horwitz
-image: images/Alyssa-Lin.jpg
+image: images/Alden.png
 role: Master's of Research 
 expertise: Biophysics
 
