@@ -1,5 +1,5 @@
 ---
-title:  25/6/2026 Sir James Black Award
+title:  2026-6-26 Sir James Black Award
 image: images/posts/IMG_0893 (1).JPG
 author: Peter Cossar
 tags: ChemBio, lab superstar
