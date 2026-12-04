@@ -2,23 +2,6 @@
 header: images/cossar-protein-complex-banner.png
 header-dark: true
 ---
-
-{% include section.html %}
-
- 
-  <p>
-    At the Cossar Lab, we develop innovative chemical strategies to control
-    protein function and unlock new opportunities for drug discovery.
-  </p>
-  <p>
-    By combining chemical biology, molecular glue discovery and structural
-    biophysics, we aim to reprogramme protein interactions, tackle challenging
-    therapeutic targets and develop new approaches to treating human disease.
-  </p>
-
-
-{% include section.html %}
-
 <style>
 /* Make the homepage header use the banner as the visual hero */
 header[data-big] {
@@ -108,6 +91,22 @@ main > section:first-of-type {
   }
 }
 </style>
+
+{% include section.html %}
+
+ 
+  <p>
+    At the Cossar Lab, we develop innovative chemical strategies to control
+    protein function and unlock new opportunities for drug discovery.
+  </p>
+  <p>
+    By combining chemical biology, molecular glue discovery and structural
+    biophysics, we aim to reprogramme protein interactions, tackle challenging
+    therapeutic targets and develop new approaches to treating human disease.
+  </p>
+
+
+{% include section.html %}
 
 ## Highlights
 
