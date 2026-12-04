@@ -81,6 +81,7 @@ Meet our great team.
 {% include section.html %}
 
 
+
 <style>
 .cossar-connect {
   background: #0c1829;
@@ -88,6 +89,7 @@ Meet our great team.
   padding: 44px 32px;
   border-radius: 18px;
   margin: 50px auto;
+  text-align: left;
 }
 
 .cossar-connect .eyebrow {
@@ -111,27 +113,43 @@ Meet our great team.
 .cossar-connect .cards {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
+  gap: 18px;
 }
 
 .cossar-connect .card {
+  display: flex;
+  flex-direction: column;
   background: #173048;
   border: 1px solid #29445b;
   border-radius: 14px;
-  padding: 25px;
+  overflow: hidden;
   text-decoration: none !important;
   color: #ffffff !important;
-  transition: transform 0.2s, border-color 0.2s;
+  transition: transform 0.25s, border-color 0.25s;
 }
 
 .cossar-connect .card:hover {
-  transform: translateY(-4px);
+  transform: translateY(-5px);
   border-color: #64e0cd;
 }
 
+.cossar-connect .card-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 25px;
+}
+
 .cossar-connect .featured {
-  grid-column: 1 / -1;
-  background: linear-gradient(120deg, #173048, #124349);
+  background: linear-gradient(135deg, #173048, #124349);
+}
+
+.cossar-connect .card-image {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  display: block;
+  margin: 0;
 }
 
 .cossar-connect .card i {
@@ -151,13 +169,14 @@ Meet our great team.
   color: #b4c1d1;
   font-size: 15px;
   line-height: 1.7;
+  margin: 0 0 20px;
 }
 
 .cossar-connect .cta {
   color: #64e0cd;
   font-weight: 600;
-  display: inline-block;
-  margin-top: 12px;
+  display: block;
+  margin-top: auto;
 }
 
 @media (max-width: 650px) {
@@ -167,6 +186,10 @@ Meet our great team.
 
   .cossar-connect .cards {
     grid-template-columns: 1fr;
+  }
+
+  .cossar-connect .card-image {
+    height: 190px;
   }
 }
 </style>
@@ -178,74 +201,127 @@ Meet our great team.
   <h2>Explore &amp; Connect</h2>
 
   <p class="intro">
-    Discover our scientific community, explore new research,
-    and connect with the Cossar Lab.
+    Discover our research environment, scientific community
+    and opportunities to connect with the Cossar Lab.
   </p>
 
   <div class="cards">
+
+    <!-- IN THE LAB -->
+
+    <a class="card featured"
+       href="{{ '/in-the-lab/' | relative_url }}">
+
+      <img class="card-image"
+           src="{{ '/images/in-the-lab/nativeMS.png' | relative_url }}"
+           alt="Experimental research in the Cossar Lab"
+           loading="lazy">
+
+      <div class="card-content">
+
+        <i class="fa-solid fa-flask"></i>
+
+        <h3>In the Lab</h3>
+
+        <p>
+          Go behind the scenes in the Cossar Lab.
+          Discover the people, experimental techniques
+          and technologies driving our research in
+          chemical biology, biophysics and drug discovery.
+        </p>
+
+        <span class="cta">
+          Explore our lab &rarr;
+        </span>
+
+      </div>
+
+    </a>
+
+    <!-- JOURNAL CLUB -->
 
     <a class="card featured"
        href="https://sites.dundee.ac.uk/alessio-ciulli/publications/journal-club/"
        target="_blank" rel="noopener noreferrer">
 
-      <i class="fa-solid fa-book-open"></i>
+      <img class="card-image"
+           src="{{ '/images/JournalClub.jpg' | relative_url }}"
+           alt="Molecular glue research"
+           loading="lazy">
 
-      <h3>CeTPD Journal Club</h3>
+      <div class="card-content">
 
-      <p>
-        Explore the latest publications, emerging discoveries
-        and scientific discussions from the Centre for
-        Targeted Protein Degradation.
-      </p>
+        <i class="fa-solid fa-book-open"></i>
 
-      <span class="cta">
-        Explore Journal Club &rarr;
-      </span>
+        <h3>CeTPD Journal Club</h3>
+
+        <p>
+          Explore the latest publications, emerging discoveries
+          and scientific discussions from the Centre for
+          Targeted Protein Degradation.
+        </p>
+
+        <span class="cta">
+          Explore Journal Club &rarr;
+        </span>
+
+      </div>
 
     </a>
+
+    <!-- LINKEDIN -->
 
     <a class="card"
        href="https://www.linkedin.com/in/peter-cossar-a4317368/"
        target="_blank" rel="noopener noreferrer">
 
-      <i class="fa-brands fa-linkedin"></i>
+      <div class="card-content">
 
-      <h3>LinkedIn</h3>
+        <i class="fa-brands fa-linkedin"></i>
 
-      <p>
-        Follow our research updates, publications,
-        and opportunities to join the lab.
-      </p>
+        <h3>LinkedIn</h3>
 
-      <span class="cta">
-        Connect &rarr;
-      </span>
+        <p>
+          Follow our research updates, publications
+          and opportunities to join the lab.
+        </p>
+
+        <span class="cta">
+          Connect &rarr;
+        </span>
+
+      </div>
 
     </a>
+
+    <!-- UNIVERSITY PROFILE -->
 
     <a class="card"
        href="https://www.dundee.ac.uk/people/peter-cossar"
        target="_blank" rel="noopener noreferrer">
 
-      <i class="fa-solid fa-graduation-cap"></i>
+      <div class="card-content">
 
-      <h3>University of Dundee</h3>
+        <i class="fa-solid fa-graduation-cap"></i>
 
-      <p>
-        Explore Dr Peter Cossar's academic profile,
-        research interests and affiliations.
-      </p>
+        <h3>University of Dundee</h3>
 
-      <span class="cta">
-        View Profile &rarr;
-      </span>
+        <p>
+          Explore Dr Peter Cossar's academic profile,
+          research interests and affiliations.
+        </p>
+
+        <span class="cta">
+          View profile &rarr;
+        </span>
+
+      </div>
 
     </a>
 
   </div>
 
 </section>
-
 
 ## Funding and Acknowledgements
 
