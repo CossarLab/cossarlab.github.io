@@ -1,9 +1,64 @@
 ---
----
-# Cossar Lab Website
-Chemical Biology and Induced Proximity
 
-At the Cossar Lab, we develop innovative chemical strategies to control protein function and unlock new opportunities for drug discovery. By combining chemical biology, molecular glue discovery, and structural biophysics, we aim to reprogramme protein interactions, tackle challenging therapeutic targets, and develop new approaches to treating human disease.
+---
+---
+
+{% include section.html size="full" %}
+
+<div class="cossar-hero">
+  <img
+    src="{{ '/images/cossar-protein-complex-banner.png' | relative_url }}"
+    alt="Targeting the Protein Complex, in contrast to the isolated protein"
+    fetchpriority="high"
+  >
+</div>
+
+<style>
+.cossar-hero {
+  width: 100%;
+  background: #03152c;
+  overflow: hidden;
+}
+
+.cossar-hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: none;
+  margin: 0;
+  border-radius: 0;
+}
+</style>
+
+{% include section.html %}
+
+# Our Research Focus
+
+At the Cossar Lab, we develop innovative chemical strategies
+to control protein function and unlock new opportunities
+for drug discovery.
+
+By combining chemical biology, molecular glue discovery,
+and structural biophysics, we aim to reprogramme protein
+interactions, tackle challenging therapeutic targets,
+and develop new approaches to treating human disease.
+
+{% include button.html
+  link="research"
+  text="Explore our research"
+  icon="fa-solid fa-microscope"
+%}
+
+{% include button.html
+  link="projects"
+  text="Discover our projects"
+  icon="fa-solid fa-flask"
+%}
+
+{% include section.html %}
+
+## Highlights
+
 
 ## Highlights
 
