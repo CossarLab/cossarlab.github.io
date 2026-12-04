@@ -46,15 +46,18 @@ and people behind our research.
 {% capture content %}
 
 {% include figure.html
-  image="images/in-the-lab/protein-expression.jpg"
-  caption="**Producing proteins** — Expressing recombinant proteins for our biochemical, biophysical and structural studies."
+  image="images/in-the-lab/Media delivery.jpg"
+  caption="**recombinant protein expression** — Chloe preparing for a large protein expression."
 %}
 
 {% include figure.html
-  image="images/in-the-lab/protein-purification.jpg"
-  caption="**Purifying proteins** — Isolating high-quality proteins to investigate their function and molecular interactions."
+  image="images/in-the-lab/protein expression.jpg"
+  caption="**Purifying proteins** — Alyssa spinning down her GPF fusion protein pellet."
 %}
-
+{% include figure.html
+  image="images/in-the-lab/protein expression.png"
+  caption="**final purified protein** — Jane and Bonds final protein."
+%}
 {% endcapture %}
 
 {% include grid.html style="square" content=content %}
