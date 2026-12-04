@@ -1,5 +1,5 @@
 ---
-title:  Alyssa Lin was awarded the Sir James Black Award for outstanding achievement based on her Honours thesis.
+title:  25/6/2026 Sir James Black Award
 image: images/posts/IMG_0893 (1).JPG
 author: Peter Cossar
 tags: ChemBio, lab superstar
