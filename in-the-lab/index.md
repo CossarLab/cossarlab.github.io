@@ -21,7 +21,7 @@ and people behind our research.
 {% capture content %}
 
 {% include figure.html
-  image="images/in-the-lab/nativeMS.png"
+  image="images/inthelab/NativeMS.png"
   caption="**Anlysing protein complexes with native MS** — Claudine loading her protein complex onto the native mass spectrometer to characterise protein–protein and protein–ligand interactions."
 %}
 
