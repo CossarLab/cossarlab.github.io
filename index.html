@@ -520,93 +520,66 @@
 
   <section class="background" data-size="page">
     <style>
-/* Make the homepage header use the banner as the visual hero */
+
+/* Homepage hero banner */
 header[data-big] {
-  padding: 40px 20px 185px;
+  padding: 40px 20px 220px;
   min-height: 430px;
-  box-shadow: inset 0 0 0 2000px rgba(3, 16, 34, 0.28);
+  background: #03152c;
+  box-shadow: none;
 }
 
-/* Pull the first section upward so the focus text sits on the same hero */
+/* Background image */
+header[data-big]::before {
+  background-size: contain;
+  background-position: center center;
+  background-repeat: no-repeat;
+  opacity: 0.65;
+}
+
+/* Research focus overlay */
 main > section:first-of-type {
-  margin-top: -150px;
+  margin-top: -180px;
   position: relative;
-  z-index: 2;
+  z-index: 11;
   background: transparent !important;
-  padding-top: 0;
-  padding-bottom: 30px;
+  padding: 20px 40px 40px;
 }
 
-/* Overlay card for the research focus wording */
+/* Research focus text */
 .home-hero-copy {
-  max-width: 720px;
-  margin: 0 auto 0 max(40px, calc((100% - 1000px) / 2));
-  padding: 30px 34px;
-  background: rgba(5, 18, 38, 0.72);
-  border: 1px solid rgba(100, 224, 205, 0.22);
-  border-radius: 18px;
-  backdrop-filter: blur(6px);
-  text-align: left;
-  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.28);
-}
-
-.home-hero-kicker {
-  color: #64e0cd;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  margin-bottom: 12px;
-}
-
-.home-hero-copy h1 {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
   color: #ffffff;
-  margin: 0 0 16px;
-  font-size: clamp(1.9rem, 2.8vw, 3rem);
-  line-height: 1.1;
 }
 
 .home-hero-copy p {
-  color: #d8e3ef;
-  margin: 0 0 14px;
-  line-height: 1.7;
-}
-
-.home-hero-copy p:last-child {
-  margin-bottom: 0;
+  color: #ffffff;
+  line-height: 1.8;
+  margin: 0 0 15px;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.9);
 }
 
 /* Mobile adjustments */
-@media (max-width: 900px) {
+@media (max-width: 700px) {
   header[data-big] {
-    padding: 30px 20px 150px;
-    min-height: 360px;
+    padding: 25px 15px 100px;
+    min-height: 0;
   }
 
   main > section:first-of-type {
-    margin-top: -110px;
+    margin-top: 0;
+    background: #03152c !important;
+    padding: 20px;
   }
 
   .home-hero-copy {
-    margin: 0 20px;
-    padding: 24px;
+    padding: 10px;
   }
 }
 
-@media (max-width: 700px) {
-  header[data-big] {
-    padding: 24px 16px 120px;
-    min-height: 320px;
-  }
-
-  main > section:first-of-type {
-    margin-top: -85px;
-  }
-
-  .home-hero-copy h1 {
-    font-size: 1.8rem;
-  }
-}
 </style>
   </section>
 
