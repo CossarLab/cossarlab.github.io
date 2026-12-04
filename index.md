@@ -80,6 +80,17 @@ Meet our great team.
 
 {% include section.html %}
 
+### CeTPD Journal Club
+
+Explore the latest research discussed at the CeTPD Journal Club.
+
+{% include button.html
+  link="https://sites.dundee.ac.uk/alessio-ciulli/publications/journal-club/"
+  text="CeTPD Journal Club"
+  icon="fa-solid fa-arrow-up-right-from-square"
+  style="bare"
+%}
+
 # site social media and other links
 - [LinkedIn](https://www.linkedin.com/in/peter-cossar-a4317368/)
 - [University of Dundee Profile](https://www.dundee.ac.uk/people/peter-cossar)
