@@ -5,9 +5,7 @@ header-dark: true
 
 {% include section.html %}
 
-<div class="home-hero-copy">
-  <div class="home-hero-kicker">OUR RESEARCH FOCUS</div>
-  <h1>Targeting protein complexes to unlock new opportunities in drug discovery</h1>
+ 
   <p>
     At the Cossar Lab, we develop innovative chemical strategies to control
     protein function and unlock new opportunities for drug discovery.
@@ -17,7 +15,7 @@ header-dark: true
     biophysics, we aim to reprogramme protein interactions, tackle challenging
     therapeutic targets and develop new approaches to treating human disease.
   </p>
-</div>
+
 
 {% include section.html %}
 
