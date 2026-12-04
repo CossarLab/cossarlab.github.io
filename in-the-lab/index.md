@@ -69,7 +69,7 @@ and people behind our research.
 {% capture content %}
 
 {% include figure.html
-  image="images/inthelab/Fishing crystals.jpg"
+  image="images/inthelab/Fishing cryrstals .jpg"
   caption="**Fishing protein crystals** — Chloe fishing protein crystals for X-ray crystallography."
 %}
 
