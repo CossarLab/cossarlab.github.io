@@ -1,5 +1,5 @@
 ---
-
+---
 # Cossar Lab Website
 Chemical Biology and Induced Proximity
 
@@ -96,29 +96,31 @@ We also acknowledge the support of the **University of Dundee**, where our resea
 
 <div style="display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 45px; margin: 35px 0;">
 
+  <!-- Royal Society -->
   <a href="https://royalsociety.org/" target="_blank" rel="noopener noreferrer">
     <img
-      src="{{ '/images/royal-society-logo.png' | relative_url }}"
+      src="{{ '/images/RS-funder.jpg' | relative_url }}"
       alt="The Royal Society"
       style="max-width: 200px; max-height: 90px; object-fit: contain;"
     >
   </a>
 
+  <!-- Michael J. Fox Foundation -->
   <a href="https://www.michaeljfox.org/" target="_blank" rel="noopener noreferrer">
     <img
-      src="{{ '/images/mjff-logo.png' | relative_url }}"
+      src="{{ '/images/MJFF.png' | relative_url }}"
       alt="Michael J. Fox Foundation"
       style="max-width: 220px; max-height: 90px; object-fit: contain;"
     >
   </a>
 
+  <!-- University of Dundee -->
   <a href="https://www.dundee.ac.uk/" target="_blank" rel="noopener noreferrer">
     <img
-      src="{{ '/images/dundee-logo.png' | relative_url }}"
+      src="{{ '/images/UOD.svg' | relative_url }}"
       alt="University of Dundee"
       style="max-width: 200px; max-height: 90px; object-fit: contain;"
     >
   </a>
 
 </div>
-
