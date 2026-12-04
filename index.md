@@ -1,64 +1,115 @@
 ---
-
+header: images/cossar-protein-complex-banner.png
+header-dark: true
 ---
----
 
-{% include section.html size="full" %}
+{% include section.html %}
 
-<div class="cossar-hero">
-  <img
-    src="{{ '/images/cossar-protein-complex-banner.png' | relative_url }}"
-    alt="Targeting the Protein Complex, in contrast to the isolated protein"
-    fetchpriority="high"
-  >
+<div class="home-hero-copy">
+  <div class="home-hero-kicker">OUR RESEARCH FOCUS</div>
+  <h1>Targeting protein complexes to unlock new opportunities in drug discovery</h1>
+  <p>
+    At the Cossar Lab, we develop innovative chemical strategies to control
+    protein function and unlock new opportunities for drug discovery.
+  </p>
+  <p>
+    By combining chemical biology, molecular glue discovery and structural
+    biophysics, we aim to reprogramme protein interactions, tackle challenging
+    therapeutic targets and develop new approaches to treating human disease.
+  </p>
 </div>
 
+{% include section.html %}
+
 <style>
-.cossar-hero {
-  width: 100%;
-  background: #03152c;
-  overflow: hidden;
+/* Make the homepage header use the banner as the visual hero */
+header[data-big] {
+  padding: 40px 20px 185px;
+  min-height: 430px;
+  box-shadow: inset 0 0 0 2000px rgba(3, 16, 34, 0.28);
 }
 
-.cossar-hero img {
-  display: block;
-  width: 100%;
-  height: auto;
-  max-width: none;
-  margin: 0;
-  border-radius: 0;
+/* Pull the first section upward so the focus text sits on the same hero */
+main > section:first-of-type {
+  margin-top: -150px;
+  position: relative;
+  z-index: 2;
+  background: transparent !important;
+  padding-top: 0;
+  padding-bottom: 30px;
+}
+
+/* Overlay card for the research focus wording */
+.home-hero-copy {
+  max-width: 720px;
+  margin: 0 auto 0 max(40px, calc((100% - 1000px) / 2));
+  padding: 30px 34px;
+  background: rgba(5, 18, 38, 0.72);
+  border: 1px solid rgba(100, 224, 205, 0.22);
+  border-radius: 18px;
+  backdrop-filter: blur(6px);
+  text-align: left;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.28);
+}
+
+.home-hero-kicker {
+  color: #64e0cd;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.home-hero-copy h1 {
+  color: #ffffff;
+  margin: 0 0 16px;
+  font-size: clamp(1.9rem, 2.8vw, 3rem);
+  line-height: 1.1;
+}
+
+.home-hero-copy p {
+  color: #d8e3ef;
+  margin: 0 0 14px;
+  line-height: 1.7;
+}
+
+.home-hero-copy p:last-child {
+  margin-bottom: 0;
+}
+
+/* Mobile adjustments */
+@media (max-width: 900px) {
+  header[data-big] {
+    padding: 30px 20px 150px;
+    min-height: 360px;
+  }
+
+  main > section:first-of-type {
+    margin-top: -110px;
+  }
+
+  .home-hero-copy {
+    margin: 0 20px;
+    padding: 24px;
+  }
+}
+
+@media (max-width: 700px) {
+  header[data-big] {
+    padding: 24px 16px 120px;
+    min-height: 320px;
+  }
+
+  main > section:first-of-type {
+    margin-top: -85px;
+  }
+
+  .home-hero-copy h1 {
+    font-size: 1.8rem;
+  }
 }
 </style>
-
-{% include section.html %}
-
-# Our Research Focus
-
-At the Cossar Lab, we develop innovative chemical strategies
-to control protein function and unlock new opportunities
-for drug discovery.
-
-By combining chemical biology, molecular glue discovery,
-and structural biophysics, we aim to reprogramme protein
-interactions, tackle challenging therapeutic targets,
-and develop new approaches to treating human disease.
-
-{% include button.html
-  link="research"
-  text="Explore our research"
-  icon="fa-solid fa-microscope"
-%}
-
-{% include button.html
-  link="projects"
-  text="Discover our projects"
-  icon="fa-solid fa-flask"
-%}
-
-{% include section.html %}
-
-## Highlights
-
 
 ## Highlights
 
