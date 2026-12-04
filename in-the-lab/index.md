@@ -26,7 +26,7 @@ and people behind our research.
 %}
 
 {% include figure.html
-  image="images/inthelab/nativeMS_2.png"
+  image="images/inthelab/NativeMS_2.png"
   caption="**processing native MS spectra** — Giulia and Claudine processing some native mass spectrometry data."
 %}
 
