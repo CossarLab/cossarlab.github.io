@@ -65,7 +65,7 @@ Our findings demonstrate that rapid, cooperative non-covalent binding precedes s
 {% endcapture %}
 
 {% include feature.html
-  image="image/ChemSci_2023"
+  image="images/ChemSci_2023.png"
   title="Mechanisms of Covalent Molecular Glues"
   text=highlight2
   flip=true
