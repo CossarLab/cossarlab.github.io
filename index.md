@@ -6,9 +6,8 @@ Chemical Biology and Induced Proximity
 At the Cossar Lab, we develop innovative chemical strategies to control protein function and unlock new opportunities for drug discovery. By combining chemical biology, molecular glue discovery, and structural biophysics, we aim to reprogramme protein interactions, tackle challenging therapeutic targets, and develop new approaches to treating human disease.
 
 # site social media and other links
-links:
-  Profile: https://www.dundee.ac.uk/people/peter-cossar 
-  Linkedin: https://www.linkedin.com/in/peter-cossar-a4317368/
+- [LinkedIn](https://www.linkedin.com/in/peter-cossar-a4317368/)
+- [University of Dundee Profile](https://www.dundee.ac.uk/people/peter-cossar)
 
 {% include section.html %}
 
