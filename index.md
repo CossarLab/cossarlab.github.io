@@ -117,7 +117,7 @@ We also acknowledge the support of the **University of Dundee**, where our resea
   <!-- University of Dundee -->
   <a href="https://www.dundee.ac.uk/" target="_blank" rel="noopener noreferrer">
     <img
-      src="{{ '/images/UOD.svg' | relative_url }}"
+      src="{{ '/images/cetpd.jpg' | relative_url }}"
       alt="University of Dundee"
       style="max-width: 200px; max-height: 90px; object-fit: contain;"
     >
