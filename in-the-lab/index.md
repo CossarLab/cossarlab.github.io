@@ -69,12 +69,12 @@ and people behind our research.
 {% capture content %}
 
 {% include figure.html
-  image="images/in-the-lab/crystal-fishing.jpg"
-  caption="**Fishing protein crystals** — Claudine and Chloe fishing protein crystals for X-ray crystallography."
+  image="images/in-the-lab/Fishing crystals.jpg"
+  caption="**Fishing protein crystals** — Chloe fishing protein crystals for X-ray crystallography."
 %}
 
 {% include figure.html
-  image="images/in-the-lab/crystallography.jpg"
+  image="images/in-the-lab/diffraction.jpg"
   caption="**Visualising molecular interactions** — Using structural biology to understand how molecular glues stabilise protein complexes at the atomic level."
 %}
 
