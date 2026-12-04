@@ -21,13 +21,18 @@ and people behind our research.
 {% capture content %}
 
 {% include figure.html
-  image="images/in-the-lab/spr.jpg"
-  caption="**Exploring molecular interactions** — Using surface plasmon resonance (SPR) to characterise protein–protein and protein–ligand interactions."
+  image="images/in-the-lab/nativeMS.png"
+  caption="**Anlysing protein complexes with native MS** — Claudine loading her protein complex onto the native mass spectrometer to characterise protein–protein and protein–ligand interactions."
 %}
 
 {% include figure.html
-  image="images/in-the-lab/compound-screening.jpg"
-  caption="**Discovering molecular glues** — Screening compound libraries to identify stabilisers of protein–protein interactions."
+  image="images/in-the-lab/nativeMS_2.png"
+  caption="**processing native MS spectra** — Giulia and Claudine processing some native mass spectrometry data."
+%}
+
+{% include figure.html
+  image="images/in-the-lab/SPR.jpg"
+  caption="**Discovering molecular glues** — Screening compound libraries to identify stabilisers of protein–protein interactions using surface plasmon resonance (SPR)."
 %}
 
 {% endcapture %}
