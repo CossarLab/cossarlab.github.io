@@ -19,3 +19,4 @@ Meet the researchers and students working in the Cossar Lab at the University of
 
 - **Chloe Jackson** — Master's student (2025–2026)
 - **Ida Pacilio** — Visiting PhD (2026)
+- **Carlo Verhoef** — PhD student (2026-2022)
