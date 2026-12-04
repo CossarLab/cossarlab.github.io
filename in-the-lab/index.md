@@ -26,12 +26,12 @@ and people behind our research.
 %}
 
 {% include figure.html
-  image="images/in-the-lab/nativeMS_2.png"
+  image="images/inthelab/nativeMS_2.png"
   caption="**processing native MS spectra** — Giulia and Claudine processing some native mass spectrometry data."
 %}
 
 {% include figure.html
-  image="images/in-the-lab/SPR.jpg"
+  image="images/inthelab/SPR.jpg"
   caption="**Discovering molecular glues** — Screening compound libraries to identify stabilisers of protein–protein interactions using surface plasmon resonance (SPR)."
 %}
 
@@ -46,16 +46,16 @@ and people behind our research.
 {% capture content %}
 
 {% include figure.html
-  image="images/in-the-lab/Media delivery.jpg"
+  image="images/inthelab/Media delivery.jpg"
   caption="**recombinant protein expression** — Chloe preparing for a large protein expression."
 %}
 
 {% include figure.html
-  image="images/in-the-lab/protein expression.jpg"
+  image="images/inthelab/protein expression.jpg"
   caption="**Purifying proteins** — Alyssa spinning down her GPF fusion protein pellet."
 %}
 {% include figure.html
-  image="images/in-the-lab/protein expression.png"
+  image="images/inthelab/protein expression.png"
   caption="**final purified protein** — Jane and Bonds final protein."
 %}
 {% endcapture %}
@@ -69,12 +69,12 @@ and people behind our research.
 {% capture content %}
 
 {% include figure.html
-  image="images/in-the-lab/Fishing crystals.jpg"
+  image="images/inthelab/Fishing crystals.jpg"
   caption="**Fishing protein crystals** — Chloe fishing protein crystals for X-ray crystallography."
 %}
 
 {% include figure.html
-  image="images/in-the-lab/diffraction.jpg"
+  image="images/inthelab/diffraction.jpg"
   caption="**Visualising molecular interactions** — Using structural biology to understand how molecular glues stabilise protein complexes at the atomic level."
 %}
 
@@ -88,12 +88,12 @@ and people behind our research.
 {% capture content %}
 
 {% include figure.html
-  image="images/in-the-lab/chemical-synthesis.jpg"
+  image="images/inthelab/chemical-synthesis.jpg"
   caption="**Making molecules** — Designing and synthesising new molecular glues in the chemistry laboratory."
 %}
 
 {% include figure.html
-  image="images/in-the-lab/compound-purification.jpg"
+  image="images/inthelab/compound-purification.jpg"
   caption="**Purifying our compounds** — Isolation and purification of newly synthesised small molecules."
 %}
 
