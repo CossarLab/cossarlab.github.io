@@ -213,9 +213,9 @@ Meet our great team.
        href="{{ '/in-the-lab/' | relative_url }}">
 
       <img class="card-image"
-           src="{{ '/images/in-the-lab/nativeMS.png' | relative_url }}"
-           alt="Experimental research in the Cossar Lab"
-           loading="lazy">
+     src="{{ '/images/inthelab/NativeMS.png' | relative_url }}"
+     alt="Experimental research in the Cossar Lab"
+     loading="lazy">
 
       <div class="card-content">
 
@@ -245,7 +245,7 @@ Meet our great team.
        target="_blank" rel="noopener noreferrer">
 
       <img class="card-image"
-           src="{{ '/images/JournalClub.jpg' | relative_url }}"
+           src="{{ '/images/JounalClub.jpg' | relative_url }}"
            alt="Molecular glue research"
            loading="lazy">
 
