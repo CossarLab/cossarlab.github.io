@@ -37,7 +37,7 @@ and people behind our research.
 
 {% endcapture %}
 
-{% include grid.html style="square" content=content %}
+{% include grid.html style="large" content=content %}
 
 {% include section.html %}
 
@@ -60,7 +60,7 @@ and people behind our research.
 %}
 {% endcapture %}
 
-{% include grid.html style="square" content=content %}
+{% include grid.html style="large" content=content %}
 
 {% include section.html %}
 
@@ -80,7 +80,7 @@ and people behind our research.
 
 {% endcapture %}
 
-{% include grid.html style="square" content=content %}
+{% include grid.html style="large" content=content %}
 
 
 ## Chemistry
@@ -99,6 +99,6 @@ and people behind our research.
 
 {% endcapture %}
 
-{% include grid.html style="square" content=content %}
+{% include grid.html style="largee" content=content %}
 
 {% include section.html %}
