@@ -16,26 +16,6 @@ and people behind our research.
 
 {% include section.html %}
 
-## Chemistry
-
-{% capture content %}
-
-{% include figure.html
-  image="images/in-the-lab/chemical-synthesis.jpg"
-  caption="**Making molecules** — Designing and synthesising new molecular glues in the chemistry laboratory."
-%}
-
-{% include figure.html
-  image="images/in-the-lab/compound-purification.jpg"
-  caption="**Purifying our compounds** — Isolation and purification of newly synthesised small molecules."
-%}
-
-{% endcapture %}
-
-{% include grid.html style="square" content=content %}
-
-{% include section.html %}
-
 ## Biophysics
 
 {% capture content %}
@@ -93,3 +73,24 @@ and people behind our research.
 {% endcapture %}
 
 {% include grid.html style="square" content=content %}
+
+
+## Chemistry
+
+{% capture content %}
+
+{% include figure.html
+  image="images/in-the-lab/chemical-synthesis.jpg"
+  caption="**Making molecules** — Designing and synthesising new molecular glues in the chemistry laboratory."
+%}
+
+{% include figure.html
+  image="images/in-the-lab/compound-purification.jpg"
+  caption="**Purifying our compounds** — Isolation and purification of newly synthesised small molecules."
+%}
+
+{% endcapture %}
+
+{% include grid.html style="square" content=content %}
+
+{% include section.html %}
