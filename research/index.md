@@ -35,7 +35,7 @@ By engaging the composite interface between 14-3-3 and the partially disordered 
 {% endcapture %}
 
 {% include feature.html
-  image="https://www.nature.com/articles/s41467-026-75333-w/figures/5"
+  image="https://www.nature.com/articles/s41467-026-75333-w/figures/3"
   title="Molecular Glue–PROTACs"
   text=highlight1
 %}
@@ -65,7 +65,7 @@ Our findings demonstrate that rapid, cooperative non-covalent binding precedes s
 {% endcapture %}
 
 {% include feature.html
-  image="https://pubs.rsc.org/view-large/figure/34257147/d3sc01732j-ga.tif"
+  image="image/ChemSci_2023"
   title="Mechanisms of Covalent Molecular Glues"
   text=highlight2
   flip=true
