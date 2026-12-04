@@ -35,7 +35,7 @@ By engaging the composite interface between 14-3-3 and the partially disordered 
 {% endcapture %}
 
 {% include feature.html
-  image="images/NatCom_2026.png"
+  image="images/NatCom_2026.webp"
   title="Molecular Glue–PROTACs"
   text=highlight1
 %}
