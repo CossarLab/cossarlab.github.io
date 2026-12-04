@@ -1,0 +1,95 @@
+---
+title: In the Lab
+nav:
+  order: 4
+  tooltip: A look inside the Cossar Lab
+---
+
+# {% include icon.html icon="fa-solid fa-flask" %} In the Lab
+
+A glimpse into life in the Cossar Lab. Our research brings together 
+chemistry, biophysics, molecular biology and structural biology 
+to develop new chemical approaches to manipulate protein function.
+
+Explore some of the experimental techniques, day-to-day activities 
+and people behind our research.
+
+{% include section.html %}
+
+## Chemistry
+
+{% capture content %}
+
+{% include figure.html
+  image="images/in-the-lab/chemical-synthesis.jpg"
+  caption="**Making molecules** — Designing and synthesising new molecular glues in the chemistry laboratory."
+%}
+
+{% include figure.html
+  image="images/in-the-lab/compound-purification.jpg"
+  caption="**Purifying our compounds** — Isolation and purification of newly synthesised small molecules."
+%}
+
+{% endcapture %}
+
+{% include grid.html style="square" content=content %}
+
+{% include section.html %}
+
+## Biophysics
+
+{% capture content %}
+
+{% include figure.html
+  image="images/in-the-lab/spr.jpg"
+  caption="**Exploring molecular interactions** — Using surface plasmon resonance (SPR) to characterise protein–protein and protein–ligand interactions."
+%}
+
+{% include figure.html
+  image="images/in-the-lab/compound-screening.jpg"
+  caption="**Discovering molecular glues** — Screening compound libraries to identify stabilisers of protein–protein interactions."
+%}
+
+{% endcapture %}
+
+{% include grid.html style="square" content=content %}
+
+{% include section.html %}
+
+## Protein Expression and Purification
+
+{% capture content %}
+
+{% include figure.html
+  image="images/in-the-lab/protein-expression.jpg"
+  caption="**Producing proteins** — Expressing recombinant proteins for our biochemical, biophysical and structural studies."
+%}
+
+{% include figure.html
+  image="images/in-the-lab/protein-purification.jpg"
+  caption="**Purifying proteins** — Isolating high-quality proteins to investigate their function and molecular interactions."
+%}
+
+{% endcapture %}
+
+{% include grid.html style="square" content=content %}
+
+{% include section.html %}
+
+## Structural Biology
+
+{% capture content %}
+
+{% include figure.html
+  image="images/in-the-lab/crystal-fishing.jpg"
+  caption="**Fishing protein crystals** — Claudine and Chloe fishing protein crystals for X-ray crystallography."
+%}
+
+{% include figure.html
+  image="images/in-the-lab/crystallography.jpg"
+  caption="**Visualising molecular interactions** — Using structural biology to understand how molecular glues stabilise protein complexes at the atomic level."
+%}
+
+{% endcapture %}
+
+{% include grid.html style="square" content=content %}
