@@ -52,3 +52,23 @@ $one: 500px;
 .grid > :where(h1, h2, h3, h4, h5, h6) {
   display: none;
 }
+/* Large photo gallery */
+.grid[data-style="large"] {
+  --repeat: 2;
+  gap: 25px;
+  align-items: start;
+}
+
+.grid[data-style="large"] img {
+  width: 100% !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  max-width: unset;
+  max-height: unset;
+}
+
+@media (max-width: 600px) {
+  .grid[data-style="large"] {
+    --repeat: 1;
+  }
+}
