@@ -45,5 +45,9 @@
     max-width: 400px;
   }
 }
+.feature-image img[src$="NatCom_2026.png"] {
+  background-color: #ffffff;
+  object-fit: contain;
+}
 
 /*# sourceMappingURL=feature.css.map */
