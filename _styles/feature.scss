@@ -51,3 +51,7 @@ $wrap: 800px;
     max-width: calc($wrap / 2);
   }
 }
+.feature-image img[src$="NatCom_2026.png"] {
+  background-color: #ffffff;
+  object-fit: contain;
+}
