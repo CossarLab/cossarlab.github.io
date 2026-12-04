@@ -67,18 +67,23 @@ main > section:first-of-type {
 </style>
 
 
-{% include section.html %}
+  <p>
+    At the Cossar Lab, we develop innovative chemical
+    strategies to control protein function and unlock
+    new opportunities for drug discovery.
+  </p>
 
- 
   <p>
-    At the Cossar Lab, we develop innovative chemical strategies to control
-    protein function and unlock new opportunities for drug discovery.
+    By combining chemical biology, molecular glue
+    discovery and structural biophysics, we aim to
+    reprogramme protein interactions, tackle challenging
+    therapeutic targets and develop new approaches
+    to treating human disease.
   </p>
-  <p>
-    By combining chemical biology, molecular glue discovery and structural
-    biophysics, we aim to reprogramme protein interactions, tackle challenging
-    therapeutic targets and develop new approaches to treating human disease.
-  </p>
+
+</div>
+
+{% include section.html %}
 
 
 {% include section.html %}
