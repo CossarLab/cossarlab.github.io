@@ -51,11 +51,11 @@ and people behind our research.
 %}
 
 {% include figure.html
-  image="images/inthelab/protein expression.jpg"
+  image="images/inthelab/Protein expression.jpg"
   caption="**Purifying proteins** — Alyssa spinning down her GPF fusion protein pellet."
 %}
 {% include figure.html
-  image="images/inthelab/protein expression.png"
+  image="images/inthelab/Protein expression.png"
   caption="**final purified protein** — Jane and Bonds final protein."
 %}
 {% endcapture %}
