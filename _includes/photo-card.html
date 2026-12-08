@@ -1,0 +1,29 @@
+
+<figure class="lab-photo-card">
+
+  <div class="lab-photo-image">
+
+    <img
+      src="{{ include.image | relative_url | uri_escape }}"
+      alt="{{ include.title | default: include.caption | escape }}"
+      loading="lazy"
+      {% include fallback.html %}
+    >
+
+  </div>
+
+  <figcaption class="lab-photo-caption">
+
+    {% if include.title %}
+      <strong>{{ include.title }}</strong>
+    {% endif %}
+
+    {% if include.caption %}
+      <div>
+        {{ include.caption | markdownify }}
+      </div>
+    {% endif %}
+
+  </figcaption>
+
+</figure>
