@@ -1,5 +1,6 @@
 ---
 title: Poster prize at the Biennial International LRRK2 Conference in Dundee.
+image: images/posts/biochem_poster.jpg
 author: Peter-Cossar
 ---
 
