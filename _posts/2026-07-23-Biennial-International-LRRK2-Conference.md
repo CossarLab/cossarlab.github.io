@@ -1,7 +1,7 @@
 ---
 title: Poster prize at the Biennial International LRRK2 Conference in Dundee.
 image: images/posts/biochem_poster.jpg
-author: Peter-Cossar
+author: Claudine-Greenwood
 ---
 
 Excited to announce that Claudine and Ida were awarded a poster prize for their work on the 14-3-3/LRRK2 project at the Biennial International LRRK2 Conference in Dundee.
