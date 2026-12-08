@@ -1,13 +1,8 @@
-
----
----
-
+@charset "UTF-8";
 /* =========================================
    COSSAR LAB — REUSABLE CONTENT MODULES
    ========================================= */
-
 /* Content cards */
-
 .lab-content-card {
   display: flex;
   flex-direction: column;
@@ -69,7 +64,6 @@
 }
 
 /* Information panels */
-
 .lab-note {
   margin: 20px 0;
   padding: 18px;
@@ -79,7 +73,6 @@
 }
 
 /* Photo cards */
-
 .lab-photo-card {
   display: flex;
   flex-direction: column;
@@ -129,7 +122,6 @@
 }
 
 /* Equal-height columns */
-
 .cols:has(.lab-content-card),
 .cols:has(.lab-photo-card) {
   align-items: stretch;
@@ -137,7 +129,6 @@
 }
 
 /* Page introduction */
-
 .lab-intro {
   max-width: 850px;
   margin: 0 auto 30px;
@@ -147,28 +138,22 @@
 }
 
 /* Mobile formatting */
-
 @media (max-width: 750px) {
-
   .cols:has(.lab-content-card),
   .cols:has(.lab-photo-card) {
     grid-template-columns: 1fr;
   }
-
   .lab-content-card {
     padding: 22px;
   }
-
   .lab-photo-image {
     height: 300px;
   }
-
 }
-
 @media (max-width: 480px) {
-
   .lab-photo-image {
     height: 250px;
   }
-
 }
+
+/*# sourceMappingURL=content-modules.css.map */
