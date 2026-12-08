@@ -1,4 +1,3 @@
-
 ---
 title: About the Lab
 nav:
