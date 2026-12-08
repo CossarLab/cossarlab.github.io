@@ -7,8 +7,7 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-feather-pointed" %}Blog
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+Discover what's happening in the Cossar Lab! From exciting scientific discoveries and new publications to conferences, collaborations, and team milestones, follow our journey as we develop new chemical approaches to understand and manipulate protein function.
 
 {% include section.html %}
 
