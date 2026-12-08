@@ -1,5 +1,5 @@
 ---
-title: About the Lab
+title: Contact
 nav:
   order: 5
   tooltip: Opportunities, collaborations and contact
