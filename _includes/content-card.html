@@ -1,0 +1,28 @@
+
+<div class="lab-content-card {% if include.accent %}lab-content-card-accent{% endif %}">
+
+  {% if include.icon %}
+    <div class="lab-card-icon">
+      {% include icon.html icon=include.icon %}
+    </div>
+  {% endif %}
+
+  {% if include.title %}
+    <h3>{{ include.title }}</h3>
+  {% endif %}
+
+  <div class="lab-card-content">
+    {{ include.text | markdownify }}
+  </div>
+
+  {% if include.link %}
+    <div class="lab-card-actions">
+      {% include button.html
+        link=include.link
+        text=include.button
+        icon=include.button_icon
+      %}
+    </div>
+  {% endif %}
+
+</div>
