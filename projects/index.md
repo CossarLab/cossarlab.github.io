@@ -52,7 +52,7 @@ and interaction states of disordered proteins.
 {% endcapture %}
 
 {% include feature.html
-  image="images/projects/disordered-complexes.png"
+  image="images/capturing disordered proteins.jpg"
   text=project1
 %}
 
