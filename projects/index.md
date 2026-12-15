@@ -118,7 +118,7 @@ alternative approach to manipulating LRRK2 function.
 {% endcapture %}
 
 {% include feature.html
-  image="images/projects/lrrk2-molecular-glues.png"
+  image="images/LRRK2_14-3-3.png"
   flip=true
   text=project2
 %}
