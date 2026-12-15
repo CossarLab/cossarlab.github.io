@@ -58,13 +58,17 @@ and people behind our research.
   image="images/inthelab/AKTA.png"
   caption="**Protein purification** — Jane and Chloe purifying protein."
 %}
+{% include figure.html
+  image="images/inthelab/IMG_4628.jpeg"
+  caption="**XXXXXX** — Alberto culturing."
+%}
 {% endcapture %}
 
 {% include grid.html style="large" content=content %}
 
 {% include section.html %}
 
-## Structural Biology
+# Structural Biology
 
 {% capture content %}
 
@@ -88,8 +92,8 @@ and people behind our research.
 {% capture content %}
 
 {% include figure.html
-  image="images/inthelab/chemical-synthesis.jpg"
-  caption="**Making molecules** — Designing and synthesising new molecular glues in the chemistry laboratory."
+  image="images/inthelab/peptide_synth.jpeg"
+  caption="**Peptide synthesis** — Giulia setting up the microwave reactor for peptide synthesis."
 %}
 
 {% include figure.html
