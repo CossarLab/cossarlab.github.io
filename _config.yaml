@@ -17,6 +17,10 @@ github: CossarLab
 
 ### jekyll settings
 
+
+url: "https://cossarlab.github.io"
+baseurl: ""
+
 # front matter defaults
 defaults:
   # all markdown files
