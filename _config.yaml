@@ -1,3 +1,7 @@
+
+url: "https://cossarlab.github.io"
+baseurl: ""
+
 # site properties and page defaults
 title: CossarLab
 subtitle: Chemical Biology and Induced Proximity
@@ -18,8 +22,6 @@ github: CossarLab
 ### jekyll settings
 
 
-url: "https://cossarlab.github.io"
-baseurl: ""
 
 # front matter defaults
 defaults:
