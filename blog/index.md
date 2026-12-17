@@ -1,9 +1,12 @@
 ---
 title: News
+seo_title: "Research News & Scientific Discoveries | Cossar Lab"
+description: "Latest research discoveries, publications, awards, conferences and team news from the Cossar Lab at the University of Dundee."
 nav:
   order: 4
-  tooltip: Musings and miscellany
+  tooltip: Latest lab news
 ---
+
 
 # {% include icon.html icon="fa-solid fa-feather-pointed" %}Blog
 
