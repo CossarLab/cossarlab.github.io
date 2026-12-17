@@ -1,4 +1,6 @@
+
 {% assign filename = page.path | split: "/" | last %}
+
 {% if page.name and page.name != filename %}
   {% assign title = page.name %}
 {% elsif page.title %}
@@ -7,97 +9,136 @@
   {% assign title = nil %}
 {% endif %}
 
-{% assign title = title | xml_escape %}
-
 {% assign fulltitle = "" | split: "," %}
+
 {% if title and title != "" %}
   {% assign fulltitle = fulltitle | push: title %}
 {% endif %}
+
 {% if site.title and site.title != "" %}
   {% assign fulltitle = fulltitle | push: site.title %}
 {% endif %}
+
 {% assign fulltitle = fulltitle | join: " | " %}
 
-{% assign subtitle = site.subtitle %}
+{% if page.seo_title %}
+  {% assign fulltitle = page.seo_title %}
+{% endif %}
 
 {% assign description = page.description | default: site.description %}
-{% if site.subtitle %}
-  {% capture description -%}
-    {{ site.subtitle }}. {{ description }}
-  {%- endcapture %}
-{% endif %}
-{% capture url -%}
-  {{ site.url }}{{ site.baseurl }}
-{%- endcapture %}
-
-{% assign description = description | xml_escape %}
+{% assign url = page.url | absolute_url %}
 
 {% assign png = "images/icon.png" | file_exists %}
 {% assign jpg = "images/icon.jpg" | file_exists %}
-{% assign icon = png | default: jpg | relative_url %}
+{% assign icon = png | default: jpg | absolute_url %}
 
 {% assign jpg = "images/share.jpg" | file_exists %}
 {% assign png = "images/share.png" | file_exists %}
-{% assign share = jpg | default: png | relative_url %}
+{% assign share = jpg | default: png | absolute_url %}
 
 {% assign published = page.date | date_to_xmlschema %}
 {% assign updated = page.last_modified_at | date_to_xmlschema %}
 
 {% assign feed = "feed.xml" | absolute_url %}
 
+<!-- Core SEO metadata -->
+
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>{{ fulltitle }}</title>
+<title>{{ fulltitle | xml_escape }}</title>
 
-<link rel="icon" href="{{ icon }}">
+<meta name="title" content="{{ fulltitle | xml_escape }}">
+<meta name="description" content="{{ description | xml_escape }}">
 
-<meta name="title" content="{{ title }}">
-<meta name="description" content="{{ description }}">
+<link rel="canonical" href="{{ url | xml_escape }}">
+<link rel="icon" href="{{ icon | xml_escape }}">
 
-<meta property="og:title" content="{{ title }}">
-<meta property="og:site_title" content="{{ site.title | xml_escape }}">
-<meta property="og:description" content="{{ description }}">
-<meta property="og:url" content="{{ url }}">
-<meta property="og:image" content="{{ share }}">
-<meta property="og:locale" content="en_US">
+<!-- Open Graph metadata -->
 
-<meta property="twitter:title" content="{{ title }}">
-<meta property="twitter:description" content="{{ description }}">
-<meta property="twitter:url" content="{{ url }}">
-<meta property="twitter:card" content="summary_large_image">
-<meta property="twitter:image" content="{{ share }}">
+<meta property="og:title" content="{{ fulltitle | xml_escape }}">
+<meta property="og:site_name" content="{{ site.title | xml_escape }}">
+<meta property="og:description" content="{{ description | xml_escape }}">
+<meta property="og:url" content="{{ url | xml_escape }}">
+<meta property="og:image" content="{{ share | xml_escape }}">
+<meta property="og:locale" content="en_GB">
+
+<!-- Twitter / X metadata -->
+
+<meta name="twitter:title" content="{{ fulltitle | xml_escape }}">
+<meta name="twitter:description" content="{{ description | xml_escape }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{{ share | xml_escape }}">
+
+<!-- Article metadata -->
 
 {% if page.author %}
   <meta name="author" content="{{ page.author | xml_escape }}">
+{% endif %}
+
+{% if page.collection == "posts" %}
   <meta property="og:type" content="article">
-  <meta property="og:updated_time" content="{{ updated }}">
-  <meta property="article:published_time" content="{{ published }}">
-  <meta property="article:modified_time" content="{{ updated }}">
-  <meta name="revised" content="{{ updated }}">
+
+  {% if page.date %}
+    <meta property="article:published_time" content="{{ published }}">
+  {% endif %}
+
+  {% if page.last_modified_at %}
+    <meta property="article:modified_time" content="{{ updated }}">
+  {% endif %}
+
 {% else %}
   <meta property="og:type" content="website">
 {% endif %}
 
+<!-- Structured data for search engines -->
+
 <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
+{
+  "@context": "https://schema.org",
+
+  {% if page.collection == "posts" %}
+    "@type": "BlogPosting",
+
     {% if page.author %}
-      "@type": "BlogPosting",
-      "author": { "@type": "Person", "name": "{{ title }}" },
-      "datePublished": "{{ published }}",
-      "dateModified": "{{ updated }}",
-    {% else %}
-      "@type": "WebSite",
+      "author": {
+        "@type": "Person",
+        "name": {{ page.author | jsonify }}
+      },
     {% endif %}
-    "name": "{{ title }}",
-    "description": "{{ description }}",
-    "headline": "{{ title }}",
-    "publisher": {
-      "@type": "Organization",
-      "logo": { "@type": "ImageObject", "url": "{{ icon }}" }
-    },
-    "url": "{{ url }}"
+
+    {% if page.date %}
+      "datePublished": {{ published | jsonify }},
+    {% endif %}
+
+    {% if page.last_modified_at %}
+      "dateModified": {{ updated | jsonify }},
+    {% endif %}
+
+  {% elsif page.url == "/" or page.url == "/index.html" %}
+    "@type": "WebSite",
+    "alternateName": "CossarLab",
+
+  {% else %}
+    "@type": "WebPage",
+
+  {% endif %}
+
+  "name": {% if page.url == "/" or page.url == "/index.html" %}{{ site.title | jsonify }}{% else %}{{ fulltitle | jsonify }}{% endif %},
+  "description": {{ description | jsonify }},
+  "headline": {{ fulltitle | jsonify }},
+  "url": {{ url | jsonify }},
+  "publisher": {
+    "@type": "Organization",
+    "name": "Cossar Lab",
+    "url": "https://cossarlab.github.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": {{ icon | jsonify }}
+    }
   }
+}
 </script>
+
+<!-- RSS feed -->
 
 <link rel="alternate" type="application/rss+xml" href="{{ feed }}">
