@@ -1,9 +1,13 @@
+
 ---
 title: Research
+seo_title: "Molecular Glue Research & Publications | Cossar Lab"
+description: "Explore publications from the Cossar Lab on molecular glues, covalent chemistry, protein–protein interaction stabilisation and induced-proximity therapeutics."
 nav:
   order: 1
   tooltip: Published works
 ---
+
 
 # {% include icon.html icon="fa-solid fa-microscope" %}Research
 
