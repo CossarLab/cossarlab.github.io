@@ -1,5 +1,7 @@
 ---
 title: Team
+seo_title: "Our Research Team | Cossar Lab | University of Dundee"
+description: "Meet Dr Peter Cossar and the researchers developing molecular glues and induced-proximity technologies at the University of Dundee."
 nav:
   order: 3
   tooltip: Meet our team
