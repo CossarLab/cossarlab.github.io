@@ -1,5 +1,3 @@
-
-
 ---
 header: images/cossar-protein-complex-banner.png
 header-dark: true
