@@ -3,9 +3,9 @@ url: "https://cossarlab.github.io"
 baseurl: ""
 
 # site properties and page defaults
-title: CossarLab
+title: Cossar Lab
 subtitle: Chemical Biology and Induced Proximity
-description: At the Cossar Lab, we develop innovative chemical strategies to control protein function and unlock new opportunities for drug discovery. By combining chemical biology, molecular glue discovery, and structural biophysics, we aim to reprogramme protein interactions, tackle challenging therapeutic targets, and develop new approaches to treating human disease.
+description: "The Cossar Lab at the University of Dundee develops molecular glues and induced-proximity technologies to reprogramme protein interactions and advance drug discovery."
 header: images/background.jpg
 footer: images/background.jpg
 proofer: false
