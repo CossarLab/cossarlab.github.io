@@ -1,6 +1,10 @@
+
+
 ---
 header: images/cossar-protein-complex-banner.png
 header-dark: true
+seo_title: "Cossar Lab | Molecular Glues & Chemical Biology | Dundee"
+description: "The Cossar Lab at the University of Dundee develops molecular glues and induced-proximity technologies to reprogramme protein interactions and advance drug discovery."
 ---
 
 <style>
