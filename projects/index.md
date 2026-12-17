@@ -1,9 +1,13 @@
+
 ---
 title: Projects
+seo_title: "Molecular Glue Discovery & Research Projects | Cossar Lab"
+description: "Discover our research on 14-3-3 molecular glues, intrinsically disordered proteins, LRRK2 and molecular glue–PROTAC technologies."
 nav:
   order: 2
   tooltip: Explore our research projects
 ---
+
 
 # {% include icon.html icon="fa-solid fa-flask" %} Research Projects
 
