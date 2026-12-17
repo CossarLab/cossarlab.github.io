@@ -1,9 +1,12 @@
 ---
 title: Contact
+seo_title: "Join the Cossar Lab | PhD & Postdoctoral Opportunities"
+description: "Explore PhD, postdoctoral and student research opportunities in molecular glue discovery and chemical biology at the University of Dundee."
 nav:
   order: 5
   tooltip: Opportunities, collaborations and contact
 ---
+
 
 # {% include icon.html icon="fa-solid fa-flask" %} Join the Cossar Lab
 
