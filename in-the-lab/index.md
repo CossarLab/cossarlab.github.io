@@ -123,5 +123,3 @@ and people behind our research.
 {% endcapture %}
 
 {% include grid.html style="large" content=content %}
-
-{% include section.html %}
