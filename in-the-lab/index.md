@@ -60,7 +60,7 @@ and people behind our research.
 %}
 {% include figure.html
   image="images/inthelab/IMG_4628.jpeg"
-  caption="**XXXXXX** — Alberto culturing."
+  caption="**Cell-based assays** — Alberto culturing cells for compound treatments.."
 %}
 {% endcapture %}
 
@@ -83,7 +83,7 @@ and people behind our research.
 %}
 
 {% include figure.html
-  image="images/inthelab/diffraction.jpg"
+  image="images/inthelab/Alden_PCR.jpg"
   caption="**Optimizing protein buffer conditions** — Alden performing a thermal shift assay to identify the best buffer conditions for his protein"
 %}
 
