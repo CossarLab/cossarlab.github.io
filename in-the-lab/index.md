@@ -7,11 +7,11 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-flask" %} In the Lab
 
-A glimpse into life in the Cossar Lab. Our research brings together 
-chemistry, biophysics, molecular biology and structural biology 
+A glimpse into life in the Cossar Lab. Our research brings together
+chemistry, biophysics, molecular biology and structural biology
 to develop new chemical approaches to manipulate protein function.
 
-Explore some of the experimental techniques, day-to-day activities 
+Explore some of the experimental techniques, day-to-day activities
 and people behind our research.
 
 {% include section.html %}
@@ -22,12 +22,12 @@ and people behind our research.
 
 {% include figure.html
   image="images/inthelab/NativeMS.png"
-  caption="**Anlysing protein complexes with native MS** — Claudine loading her protein complex onto the native mass spectrometer to characterise protein–protein and protein–ligand interactions."
+  caption="**Analysing protein complexes with native MS** — Claudine loading her protein complex onto the native mass spectrometer to characterise protein–protein and protein–ligand interactions."
 %}
 
 {% include figure.html
   image="images/inthelab/NativeMS_2.png"
-  caption="**processing native MS spectra** — Giulia and Claudine processing some native mass spectrometry data."
+  caption="**Processing native MS spectra** — Giulia and Claudine analysing native mass spectrometry data."
 %}
 
 {% include figure.html
@@ -47,34 +47,47 @@ and people behind our research.
 
 {% include figure.html
   image="images/inthelab/Media delivery.jpg"
-  caption="**recombinant protein expression** — Chloe preparing for a large protein expression."
+  caption="**Recombinant protein expression** — Chloe preparing for a large-scale protein expression."
 %}
 
 {% include figure.html
   image="images/inthelab/Protein expression.jpg"
-  caption="**Purifying proteins** — Alyssa spinning down her GPF fusion protein pellet."
+  caption="**Expressing recombinant proteins** — Alyssa harvesting cells expressing her GFP fusion protein."
 %}
+
 {% include figure.html
   image="images/inthelab/AKTA.png"
-  caption="**Protein purification** — Jane and Chloe purifying protein."
+  caption="**Protein purification** — Jane and Chloe purifying recombinant proteins."
 %}
-{% include figure.html
-  image="images/inthelab/IMG_4628.jpeg"
-  caption="**Cell-based assays** — Alberto culturing cells for compound treatments.."
-%}
+
 {% endcapture %}
 
 {% include grid.html style="large" content=content %}
 
 {% include section.html %}
 
-# Structural Biology
+## Cell Biology
+
+{% capture content %}
+
+{% include figure.html
+  image="images/inthelab/IMG_4628.jpeg"
+  caption="**Cell-based assays** — Alberto culturing cells in preparation for compound treatments."
+%}
+
+{% endcapture %}
+
+{% include grid.html style="large" content=content %}
+
+{% include section.html %}
+
+## Structural Biology
 
 {% capture content %}
 
 {% include figure.html
   image="images/inthelab/Fishing cryrstals .jpg"
-  caption="**Fishing protein crystals** — Chloe fishing protein crystals for X-ray crystallography."
+  caption="**Fishing protein crystals** — Chloe harvesting protein crystals for X-ray crystallography."
 %}
 
 {% include figure.html
@@ -84,13 +97,14 @@ and people behind our research.
 
 {% include figure.html
   image="images/inthelab/Alden_PCR.jpg"
-  caption="**Optimizing protein buffer conditions** — Alden performing a thermal shift assay to identify the best buffer conditions for his protein"
+  caption="**Optimising protein buffer conditions** — Alden performing a thermal shift assay to identify optimal buffer conditions for his protein."
 %}
 
 {% endcapture %}
 
 {% include grid.html style="large" content=content %}
 
+{% include section.html %}
 
 ## Chemistry
 
@@ -103,11 +117,11 @@ and people behind our research.
 
 {% include figure.html
   image="images/inthelab/Reverse phase.jpg"
-  caption="**Purifying a molecular glue** — Lewis' purifying his compound via reverse-phase chromotography using the Biotage."
+  caption="**Purifying a molecular glue** — Lewis purifying his compound using reverse-phase chromatography on the Biotage system."
 %}
 
 {% endcapture %}
 
-{% include grid.html style="largee" content=content %}
+{% include grid.html style="large" content=content %}
 
 {% include section.html %}
