@@ -82,6 +82,11 @@ and people behind our research.
   caption="**Visualising molecular interactions** — Using structural biology to understand how molecular glues stabilise protein complexes at the atomic level."
 %}
 
+{% include figure.html
+  image="images/inthelab/diffraction.jpg"
+  caption="**Optimizing protein buffer conditions** — Alden performing a thermal shift assay to identify the best buffer conditions for his protein"
+%}
+
 {% endcapture %}
 
 {% include grid.html style="large" content=content %}
@@ -97,8 +102,8 @@ and people behind our research.
 %}
 
 {% include figure.html
-  image="images/inthelab/compound-purification.jpg"
-  caption="**Purifying our compounds** — Isolation and purification of newly synthesised small molecules."
+  image="images/inthelab/Reverse phase.jpg"
+  caption="**Purifying a molecular glue** — Lewis' purifying his compound via reverse-phase chromotography using the Biotage."
 %}
 
 {% endcapture %}
