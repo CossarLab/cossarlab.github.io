@@ -1,4 +1,3 @@
-
 ---
 title: Projects
 seo_title: "Molecular Glue Discovery & Research Projects | Cossar Lab"
